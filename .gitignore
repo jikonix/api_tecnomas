@@ -1,0 +1,4 @@
+.env
+.venv
+db.sqlite3
+apps/*/migrations/0*.py
